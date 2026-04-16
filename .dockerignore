@@ -1,0 +1,13 @@
+lang/
+README.md
+LICENSE
+.github/
+Dockerfile
+.*ignore
+.env
+.idea/
+.vscode/
+keys/
+out/
+build/
+ACTIVATION.md
